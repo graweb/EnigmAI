@@ -1,0 +1,100 @@
+[
+  {
+    "name": "Cabinet",
+    "file": "/assests/models/cabinet.glb",
+    "source": "https://poly.pizza/m/wOiMrnUuhe",
+    "creator": "CreativeTrio",
+    "license": "CC0 1.0"
+  },
+  {
+    "name": "Table Large Circular",
+    "file": "/assests/models/table-large-circular.glb",
+    "source": "https://poly.pizza/m/aG6qYcqcI0",
+    "creator": "CreativeTrio",
+    "license": "CC0 1.0"
+  },
+  {
+    "name": "Cabinet Bed Drawer Tabl",
+    "file": "/assests/models/cabinet-bed-drawer-table.glb",
+    "source": "https://poly.pizza/m/EcvXBrClPe",
+    "creator": "Kenney",
+    "license": "CC0 1.0"
+  },
+  {
+    "name": "Office Chair",
+    "file": "/assests/models/office-chair.glb",
+    "source": "https://poly.pizza/m/UfKvrZBK6C",
+    "creator": "Quaternius",
+    "license": "CC0 1.0"
+  },
+  {
+    "name": "Desk",
+    "file": "/assests/models/desk-creative-trio.glb",
+    "source": "https://poly.pizza/m/YJyJam67hJ",
+    "creator": "CreativeTrio",
+    "license": "CC0 1.0"
+  },
+  {
+    "name": "Shelf Small",
+    "file": "/assests/models/shelf-small.glb",
+    "source": "https://poly.pizza/m/TfdgUV2RYe",
+    "creator": "Quaternius",
+    "license": "CC0 1.0"
+  },
+  {
+    "name": "Ocean Chest",
+    "file": "/assests/models/ocean-chest.glb",
+    "source": "https://poly.pizza/m/u26ZhjApbs",
+    "creator": "Quaternius",
+    "license": "CC0 1.0"
+  },
+  {
+    "name": "Treasure Chest",
+    "file": "/assests/models/treasure-chest-gold.glb",
+    "source": "https://poly.pizza/m/45oG2PXzYQu",
+    "creator": "Troct Developer (Troctzul)",
+    "license": "CC-BY 3.0"
+  },
+  {
+    "name": "Skull",
+    "file": "/assests/models/skull.glb",
+    "source": "https://poly.pizza/m/ExZmhOIjka",
+    "creator": "Quaternius",
+    "license": "CC0 1.0"
+  },
+  {
+    "name": "House plant",
+    "file": "/assests/models/house-plant-google.glb",
+    "source": "https://poly.pizza/m/3qh9saogdJd",
+    "creator": "Poly by Google",
+    "license": "Creative Commons Attribution"
+  },
+  {
+    "name": "Present",
+    "file": "/assests/models/present-creative-trio.glb",
+    "source": "https://poly.pizza/m/LVg3ynJDxa",
+    "creator": "CreativeTrio",
+    "license": "CC0 1.0"
+  },
+  {
+    "name": "Lantern",
+    "file": "/assests/models/lantern.glb",
+    "source": "https://poly.pizza/m/CtHBJ1ufeW",
+    "creator": "Kay Lousberg",
+    "license": "CC0 1.0"
+  },
+  {
+    "name": "Key",
+    "file": "/assests/models/key.glb",
+    "source": "https://poly.pizza/m/h5nke04hRD",
+    "creator": "Quaternius",
+    "license": "CC0 1.0"
+  },
+  {
+    "name": "Simple Padlock",
+    "file": "/assests/models/simple-padlock.glb",
+    "source": "https://poly.pizza/m/daVwcF4sXmE",
+    "creator": "Garrett LeFever",
+    "license": "CC-BY 3.0"
+  }
+]

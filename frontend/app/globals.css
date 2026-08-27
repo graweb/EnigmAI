@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  overflow: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.nexus-chat-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.nexus-chat-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.nexus-chat-scroll::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 999px;
+}
+
+.virus-browser-shake {
+  animation: virus-screen-shake 90ms linear 8;
+  transform-origin: center;
+}
+
+.present-pulse {
+  animation: present-pulse 1.35s ease-in-out infinite;
+}
+
+@keyframes present-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 rgba(52, 211, 153, 0);
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 0 34px rgba(52, 211, 153, 0.28);
+    transform: scale(1.045);
+  }
+}
+
+@keyframes virus-screen-shake {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  20% {
+    transform: translate(-7px, 4px) rotate(-0.5deg);
+  }
+  40% {
+    transform: translate(8px, -5px) rotate(0.45deg);
+  }
+  60% {
+    transform: translate(-5px, -3px) rotate(-0.35deg);
+  }
+  80% {
+    transform: translate(6px, 5px) rotate(0.4deg);
+  }
+  100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+}
