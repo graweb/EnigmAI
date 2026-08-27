@@ -1,54 +1,32 @@
 # EnigmAI
 
-Escape room multiplayer com frontend em Next.js/React Three Fiber e backend Python com WebSocket, Redis e PostgreSQL.
+Escape room multiplayer com frontend em Next.js/React Three Fiber e backend Python com WebSocket, Redis, PostgreSQL e Ollama.
 
 ## Rodando com Docker
 
 ```bash
+docker compose up -d ollama
+docker compose exec ollama ollama pull llama3.2:latest
 docker compose up --build
 ```
 
 - Frontend: http://localhost:3000
 - Backend: http://localhost:8000
+- Ollama: http://localhost:11434
 - Health check: http://localhost:8000/health
 
-O backend executa `alembic upgrade head` automaticamente quando o container sobe.
+O backend usa `http://ollama:11434` dentro do Docker e executa `alembic upgrade head` automaticamente ao subir.
 
 ## Migrations
 
-Para rodar migrations manualmente:
-
 ```bash
+# Rodar migrations manualmente
 docker compose run --rm backend alembic upgrade head
-```
 
-Para criar uma nova migration:
-
-```bash
+# Criar nova migration
 docker compose run --rm backend alembic revision --autogenerate -m "describe change"
 ```
 
-## WebSocket da sala
+## Configuração
 
-Conecte em:
-
-```text
-ws://localhost:8000/rooms/{ROOM_CODE}/ws?player_name=Gustavo
-```
-
-Mensagens aceitas pelo backend:
-
-```json
-{
-  "type": "chat_message",
-  "payload": {
-    "message": "Como abrimos a porta?"
-  }
-}
-```
-
-Tipos suportados:
-
-- `chat_message`
-- `inventory_update`
-- `puzzle_update`
+Copie `.env.example` para `.env` se precisar alterar portas, CORS ou o modelo do Ollama.
